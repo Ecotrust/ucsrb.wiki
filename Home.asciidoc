@@ -1,1 +1,5 @@
-Welcome to the ucsrb wiki!
+### Goal 
+Allow users to explore the effects of
+forest management (prescriptions and
+treatment locations) on snowpack and
+resulting stream flows.
