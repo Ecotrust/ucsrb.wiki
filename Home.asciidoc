@@ -1,5 +1,15 @@
-### Goal 
-Allow users to explore the effects of
-forest management (prescriptions and
-treatment locations) on snowpack and
-resulting stream flows.
+# Snow2Flow
+
+## Stakeholders  
+  
+Upper Columbia Salmon Recovery Board (UCSRB)
+
+
+## Goal 
+
+Allow users to explore the effects of forest management (prescriptions and treatment locations) on snowpack and resulting stream flows.
+
+## Process  
+
+Data -> Modeling
+Define Problem -> Research + Build Empathy -> Storyboard -> User Stories -> 
