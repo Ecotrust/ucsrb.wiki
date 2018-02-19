@@ -11,5 +11,6 @@ Allow users to explore the effects of forest management (prescriptions and treat
 
 ## Process  
 
-Data -> Modeling
+Data -> Modeling  
+
 Define Problem -> Research + Build Empathy -> Storyboard -> User Stories -> 
