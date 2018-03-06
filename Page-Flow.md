@@ -11,6 +11,10 @@
       - Functionality
       - Is this the right place for the link?
          - Ryan doesn't think so.
+ - (/account) - Admin
+   - [ ] Complete
+      - Should this be /admin? 
+      - /account gives an error
  - (#) - Sign In
    - login and register modal
    - [ ] Complete
@@ -19,5 +23,8 @@
    - [x] Complete
 
 # /app - Tool
-
-
+## Header
+ - (#) - Terms
+ - (#) - Tutorial
+ - (/account) - Admin
+ - (#) - Sign Out
