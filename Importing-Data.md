@@ -1,0 +1,2 @@
+See the Google Doc here:
+[https://docs.google.com/document/d/1xv_7v3WVvdcC55Y75Yo9fOnbkqBNXXRq3y3vUPIZP_s/edit?usp=sharing](https://docs.google.com/document/d/1xv_7v3WVvdcC55Y75Yo9fOnbkqBNXXRq3y3vUPIZP_s/edit?usp=sharing)
